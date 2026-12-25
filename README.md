@@ -28,7 +28,7 @@ A machine learning project focused on foraminifera classification and recognitio
 ## Achievements
 
 - National First Prize, Higher Education Press Cup, China Undergraduate Mathematical Contest in Modeling
-- Bronze Medal, ICPC China Invitational Contest
+- Bronze Medal, ICPC East RESGIONAL
 - Author of one EI-indexed conference paper
 
 ## Contact
